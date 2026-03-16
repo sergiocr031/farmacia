@@ -1,0 +1,31 @@
+id_producto,nombre_producto,marca,precio_lista,id_categoria
+1,Acetaminofen 500 Mg,Genfar,4800,1
+2,Acetaminofen 1G,Mk,6200,1
+3,Ibuprofeno 400 Mg,Tecnoquimicas,5500,3
+4,Ibuprofeno 600 Mg,Bayer,7800,3
+5,Amoxicilina 500 Mg,Genfar,18500,2
+6,Azitromicina 500 Mg,La Sante,32000,2
+7,Ciprofloxacina 500 Mg,Mk,22000,2
+8,Vitamina C 500 Mg,Bayer,9800,4
+9,Vitamina D3 1000 Ui,La Sante,24000,4
+10,Complejo B,Genfar,12500,4
+11,Loratadina 10 Mg,Mk,4500,5
+12,Cetirizina 10 Mg,Tecnoquimicas,5800,5
+13,Enalapril 10 Mg,Genfar,8200,6
+14,Losartan 50 Mg,Mk,10500,6
+15,Omeprazol 20 Mg,La Sante,9200,7
+16,Ranitidina 150 Mg,Genfar,7800,7
+17,Crema Hidratante 200 G,Nivea,18900,8
+18,Betametasona Crema,Mk,12000,8
+19,Diclofenaco 50 Mg,Bayer,6800,3
+20,Naproxeno 500 Mg,Tecnoquimicas,7200,3
+21,Metronidazol 500 Mg,Genfar,14500,2
+22,Multivitaminico Adulto,La Sante,28000,4
+23,Calcio  Vitamina D,Bayer,19500,4
+24,Desloratadina 5 Mg,Mk,8900,5
+25,Amlodipino 5 Mg,Genfar,9800,6
+26,Pantoprazol 40 Mg,Tecnoquimicas,13200,7
+27,Dexametasona Crema,La Sante,11500,8
+28,Tramadol 50 Mg,Mk,15800,1
+29,Aspirina 100 Mg,Bayer,4200,1
+30,Clonazepam 2 Mg,Genfar,18000,6

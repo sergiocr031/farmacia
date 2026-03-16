@@ -1,0 +1,9 @@
+id_categoria,nombre_categoria,descripcion,requiere_receta
+1,Analgesicos,Medicamentos Para El Alivio Del Dolor,No
+2,Antibioticos,Medicamentos Para Infecciones Bacterianas,Si
+3,Antiinflamatorios,Medicamentos Para Reducir Inflamacion,No
+4,Vitaminas Y Suplementos,Vitaminas Minerales Y Suplementos Nutricionales,No
+5,Antialergicos,Medicamentos Para El Tratamiento De Alergias,No
+6,Antihipertensivos,Medicamentos Para La Presion Arterial Alta,Si
+7,Antiacidos Y Digestivos,Medicamentos Para Problemas Gastrointestinales,No
+8,Dermatologicos,Cremas Unguentos Y Tratamientos Para La Piel,No
